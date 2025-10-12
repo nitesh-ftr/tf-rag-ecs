@@ -1,5 +1,7 @@
 ### Infrastructure Code for RAG deployment on AWS with ECS
 
+# Iteration 1:
+![RAG Deployment on AWS](./RAG-Version1.png)
 
 # Infracost Breakdown: tf-rag-ecs (Network)
 
