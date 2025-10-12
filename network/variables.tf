@@ -35,7 +35,7 @@ variable "private_subnet_cidrs" {
 variable "database_subnet_cidrs" {
   description = "CIDR block for database subnet"
   type        = list(string)
-  default     = ["10.0.20.0/24"]
+  default     = ["10.0.20.0/24","10.0.30.0/24"]
 }
 
 variable "tags" {
